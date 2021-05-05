@@ -4,4 +4,4 @@
 
 **2)** Créer un serveur web avec docker (Recommandé) sous Linux Debian 9 
 
-**2)** Créer un projet Symfony : https://symfony.com/doc/current/setup.html
+**3)** Créer un projet Symfony : https://symfony.com/doc/current/setup.html
