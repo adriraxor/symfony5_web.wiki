@@ -8,7 +8,6 @@
 été créer par symfony par mon code source. (Recommandé d'utiliser un outil d'acccès FTP / SFTP : FileZilla, WinSCP ou autres... pour effectué le transfert du code sur votre serveur) 
 
 **4)** N'oubliez pas d'importer la base de données télécharger ici : https://github.com/adriraxor/symfony5_web/tree/main (07/05/2021 la toutes dernière version de la base de données est pas encore déployé en attendant vous pouvez synchronisé le schéma de base de donnée via docker et doctrine en faisant à la racine de votre projet (bash) un : 
-
 `bin/console doctrine:schema:update --force`) 
 
 **4)** Pour que le site fonctionne n'oubliez pas de modifier le code du fichier .env au niveau de la ligne ci-dessous : 
