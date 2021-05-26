@@ -13,3 +13,6 @@
 **4)** Pour que le site fonctionne n'oubliez pas de modifier le code du fichier .env au niveau de la ligne ci-dessous en remplaçant par vos identifiants phpmyadmin/sql et votre adresse ip / port puis le nom de la base de donnée si vous l'avez modifier : 
        `DATABASE_URL="mysql://USERMYSQL:USERSQL@YOURIP:3306/bts-app" `
 
+**5)** Si vous rencontrez un des soucis de visualisations côté css du site veuillez modifier les liens suivants dans les template .base de chaque page : 
+       `<link rel="stylesheet" href="{{ asset('../build/app.css') }}">` en ajoutant `../public/build` le /public avant le /build 
+
