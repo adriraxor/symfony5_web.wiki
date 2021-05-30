@@ -15,11 +15,12 @@
 **6)** Étapes importantes pour que le site fonctionne correctement. Vous devez installez YARN pour ce faire rendez-vous sur la documentation technique de YARN : https://classic.yarnpkg.com/en/docs/install/#debian-stable
 
 **7)** Lorsque YARN est installé correctement veuillez faire les commandes suivantes pour être sur que le manifest.json du webpack à été créer. 
-       `yarn add --dev @symfony/webpack-encore
 
-        yarn add webpack-notifier --dev
+       yarn add --dev @symfony/webpack-encore
+
+       yarn add webpack-notifier --dev
         
-        yarn encore dev`
+       yarn encore dev
 
 **6)** Si vous rencontrez un des soucis de visualisations côté css du site veuillez modifier les liens suivants dans les template .base de chaque page : 
        `<link rel="stylesheet" href="{{ asset('../build/app.css') }}">` en ajoutant `../public/build` le /public avant le /build 
