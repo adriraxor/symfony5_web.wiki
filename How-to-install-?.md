@@ -14,7 +14,7 @@
 
 **6)** Étapes importantes pour que le site fonctionne correctement. Vous devez installez YARN pour ce faire rendez-vous sur la documentation technique de YARN : https://classic.yarnpkg.com/en/docs/install/#debian-stable
 
-**7)** Lorsque YARN est installé correctement veuillez faire les commandes suivantes pour être sur que le manifest.json du webpack à été créer. 
+**7)** Lorsque YARN est installé correctement veuillez faire les commandes suivantes pour être sur que le manifest.json du webpack a été créé. 
 
        yarn add --dev @symfony/webpack-encore
 
